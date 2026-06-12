@@ -1,0 +1,8 @@
+ 1 try  . "c:\Users\Administrator\Downloads\Microsoft VS Code\3c631b164c\resources\app\out\vs\workbench\contrib\ter...
+   2 py testing.py                                                                                                       
+   3 git status                                                                                                          
+   4 git add .\testing.py                                                                                                
+   5 git status                                                                                                          
+   6 git commit -m "added this file"                                                                                     
+   7 git status                                                                                                          
+   8 clear 
